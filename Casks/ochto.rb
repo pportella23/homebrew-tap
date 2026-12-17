@@ -1,6 +1,6 @@
 cask "ochto" do
-  version "1.4.4"
-  sha256 "b29d60cad99ffbc9ed87fa030fa1de7a7e58a839ba7710d62f5dafa9f15c9f1d"
+  version "2.0.0"
+  sha256 "f5d49f669894a26c4282414c4c1f2da9998647911ab503077a1748455ff96f69"
 
   url "https://github.com/pportella23/ochto-releases/releases/download/v#{version}/Ochto-arm64.dmg"
   name "Ochto"
